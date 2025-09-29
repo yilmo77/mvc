@@ -1,0 +1,12 @@
+{
+  "name": "mvc/framework",
+  "description": "A simple PHP 8.2 micro framework",
+  "require": {
+    "php": "^8.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "MVC\\": "application/"
+    }
+  }
+}
